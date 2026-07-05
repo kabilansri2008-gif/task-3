@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Alex Carter | Personal Portfolio Website" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Alex Carter | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-ring"></div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">Alex<span>Carter</span></a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Hello, I’m</p>
+            <h1>Alex Carter</h1>
+            <h2><span id="typingText"></span><span class="cursor">|</span></h2>
+            <p class="intro">
+              I design thoughtful digital experiences and build polished web applications
+              that merge performance, creativity, and usability.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="assets/resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+              <a href="#contact" class="btn btn-ghost">Hire Me</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>5+</strong>
+                <span>Projects</span>
+              </div>
+              <div>
+                <strong>3+</strong>
+                <span>Years Experience</span>
+              </div>
+              <div>
+                <strong>100%</strong>
+                <span>Dedicated</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="image-card">
+              <img src="assets/images/hero-avatar.svg" alt="Portrait illustration of Alex Carter" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Crafting engaging digital experiences</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card reveal">
+              <h3>Who I Am</h3>
+              <p>
+                I’m a front-end developer focused on building responsive, high-performing
+                interfaces that feel smooth and intuitive across devices.
+              </p>
+              <p>
+                My work blends design thinking and development to create memorable user
+                journeys that support both business goals and user needs.
+              </p>
+            </div>
+
+            <div class="about-card reveal">
+              <h3>Career Objective</h3>
+              <p>
+                To contribute as a creative developer in a forward-thinking organization where
+                I can build modern products, solve real problems, and keep learning.
+              </p>
+            </div>
+
+            <div class="about-card reveal">
+              <h3>Education & Interests</h3>
+              <ul>
+                <li>B.Sc. in Computer Science</li>
+                <li>Focused on web technologies and UI systems</li>
+                <li>Interests: music, photography, cycling, and hiking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section alt-bg">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Skills</p>
+            <h2>Tools and technologies I enjoy working with</h2>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>HTML</span>
+                <strong>95%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 95%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>CSS</span>
+                <strong>92%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 92%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>JavaScript</span>
+                <strong>90%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 90%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>Git & GitHub</span>
+                <strong>88%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 88%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>C</span>
+                <strong>84%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 84%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>Java</span>
+                <strong>82%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 82%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>Python</span>
+                <strong>80%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 80%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>Responsive Design</span>
+                <strong>94%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 94%"></span></div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-title">
+                <span>VS Code</span>
+                <strong>97%</strong>
+              </div>
+              <div class="progress-bar"><span style="width: 97%"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work that reflects my style and skills</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <img src="assets/images/project-calculator.svg" alt="Calculator project preview" />
+              <div class="project-content">
+                <h3>Calculator</h3>
+                <p>A sleek calculator app with a clean UI and keyboard support.</p>
+                <div class="tech-stack">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live Demo</a>
+                  <a href="https://github.com/kabilansri2008-gif/task-2.git" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img src="assets/images/project-gallery.svg" alt="Image gallery project preview" />
+              <div class="project-content">
+                <h3>Image Gallery</h3>
+                <p>A responsive gallery experience with filtering and lightbox interactions.</p>
+                <div class="tech-stack">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live Demo</a>
+                  <a href="https://github.com/kabilansri2008-gif/task-1-for-intent.git" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img src="assets/images/project-weather.svg" alt="Weather app project preview" />
+              <div class="project-content">
+                <h3>Weather App</h3>
+                <p>An elegant weather dashboard using live data and animated UI states.</p>
+                <div class="tech-stack">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live Demo</a>
+                  <a href="#" class="btn btn-small btn-secondary">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img src="assets/images/project-todo.svg" alt="To-do list project preview" />
+              <div class="project-content">
+                <h3>To-Do List</h3>
+                <p>A focused productivity app with task filtering and local storage support.</p>
+                <div class="tech-stack">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live Demo</a>
+                  <a href="#" class="btn btn-small btn-secondary">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img src="assets/images/project-portfolio.svg" alt="Portfolio website project preview" />
+              <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>A polished one-page portfolio with responsive sections and smooth motion.</p>
+                <div class="tech-stack">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live Demo</a>
+                  <a href="#" class="btn btn-small btn-secondary">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="resume" class="section alt-bg">
+        <div class="container resume-grid">
+          <div class="reveal">
+            <div class="section-heading">
+              <p class="eyebrow">Resume</p>
+              <h2>Experience, education, and credentials</h2>
+            </div>
+            <div class="resume-card">
+              <h3>Education</h3>
+              <ul>
+                <li>B.Sc. in Computer Science — 2022</li>
+                <li>Web Development Specialization — 2023</li>
+              </ul>
+              <h3>Certifications</h3>
+              <ul>
+                <li>Responsive Web Design</li>
+                <li>JavaScript Algorithms & Data Structures</li>
+              </ul>
+              <h3>Experience</h3>
+              <ul>
+                <li>Frontend Developer Intern — 2023</li>
+                <li>UI Enthusiast and Freelancer — 2024</li>
+              </ul>
+              <a href="assets/resume.pdf" class="btn btn-primary" download>Download Resume</a>
+            </div>
+          </div>
+
+          <div class="resume-preview reveal">
+            <iframe title="Resume preview" src="assets/resume.pdf"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Achievements</p>
+            <h2>Milestones that shaped my growth</h2>
+          </div>
+          <div class="achievements-grid">
+            <div class="achievement-card reveal">
+              <i class="fa-solid fa-medal"></i>
+              <h3>Certificates</h3>
+              <p>Completed multiple professional web development certifications.</p>
+            </div>
+            <div class="achievement-card reveal">
+              <i class="fa-solid fa-code"></i>
+              <h3>Coding Competitions</h3>
+              <p>Participated in several coding challenges and hackathons.</p>
+            </div>
+            <div class="achievement-card reveal">
+              <i class="fa-solid fa-chalkboard-user"></i>
+              <h3>Workshops</h3>
+              <p>Delivered and attended UI/UX and modern web workshops.</p>
+            </div>
+            <div class="achievement-card reveal">
+              <i class="fa-solid fa-trophy"></i>
+              <h3>Awards</h3>
+              <p>Recognized for clean design execution and problem-solving.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt-bg">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <div class="section-heading">
+              <p class="eyebrow">Contact</p>
+              <h2>Let’s create something remarkable together</h2>
+            </div>
+            <form class="contact-form">
+              <input type="text" placeholder="Name" required />
+              <input type="email" placeholder="Email" required />
+              <input type="text" placeholder="Subject" required />
+              <textarea rows="5" placeholder="Message" required></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+
+          <div class="contact-details reveal">
+            <h3>Contact Information</h3>
+            <p><i class="fa-solid fa-envelope"></i> alex.carter@email.com</p>
+            <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fa-solid fa-location-dot"></i> New York, USA</p>
+            <div class="social-links">
+              <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Alex Carter. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
